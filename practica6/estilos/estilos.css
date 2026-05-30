@@ -1,0 +1,69 @@
+body{
+	background: url("../img/prism.webp"),blue;
+	font-family: verdana;
+}
+
+div{
+	background: skyblue;
+	width: 70%;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 20px;
+	border: 1px solid ;
+}
+
+.volver{
+	background: skyblue;
+	width: 70%;
+
+	margin: 20px auto;
+
+	padding: 20px;
+	border-radius: 20px;
+	border: 1px solid ;
+
+	display: flex;
+	justify-content: center;
+}
+
+/*centrar titulo y justificar parrafos en cajaprincipal*/
+
+.cajaprincipal h2{
+	text-align: center;
+}
+
+.cajaprincipal p{
+	text-align: justify;
+}
+
+/*centrar todo el texto de cajaprincipal*/
+
+.cajafinal{
+	text-align: center;
+}
+
+div:hover{
+	background: black;
+	color: white;
+}
+
+.volver button {
+    padding: 30px 40px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: #00a8a8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.volver button:hover {
+    background-color: #007c7c;
+}
+
+.volver a{
+    text-decoration: none;
+    color: white;
+}

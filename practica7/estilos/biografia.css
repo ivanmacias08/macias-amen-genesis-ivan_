@@ -1,0 +1,80 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body{
+	background: #343a40;
+	font-family: "Shadows Into Light", cursive;
+}
+
+header{
+	width: 100%;
+	height: 400px;
+	background: url("../img/monster.jpg");
+	background-repeat: no-repeat;
+	background-size:cover;
+	background-position: center center;
+}
+
+main{
+	width: 100%;
+	padding: 20px;
+	background: white;
+}
+
+main .foto{
+	width: 150px;
+	height: 150px;
+	background: black;
+	border-radius: 100%;
+	margin-top: -100px;
+	margin-bottom: 30px;
+	border: 3px solid white;
+}
+
+
+/*En este espacio pondremos la foto dentro de la caja*/
+
+main .texto h3{
+	margin: 20px 0;
+}
+
+main .texto
+
+footer{
+	background: #000000;
+	padding: 35px;
+	text-align: center;
+}
+
+main .foto img{
+	width: 100%;
+	border-radius: 100%;
+}
+
+footer .rs a{
+	color: white;
+	text-decoration: none;
+	font-size: 25px;
+	margin: 10px 15px;
+	display: inline-block;
+
+}
+
+.contenedor{
+	width: 80%;
+	margin: 0 auto;
+}
+
+h2{
+	color: white;
+}
+
+footer .rs a:hover{
+	color:white;
+	font-size: 30px;
+	transition: 0.5s;
+}
+
